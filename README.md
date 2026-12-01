@@ -6,7 +6,7 @@
 
 <p align="center">
   <strong>Certified Full Stack Engineer</strong><br />
-  Full Stack Engineer&nbsp; · &nbsp;Python Developer&nbsp; · &nbsp;Three.js Developer
+    AI Engineer&nbsp; Full Stack Engineer&nbsp; · &nbsp;Python Developer&nbsp; · &nbsp;Three.js Developer
 </p>
 
 <p align="center">
